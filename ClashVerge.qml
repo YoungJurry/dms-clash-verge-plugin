@@ -5,6 +5,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -353,7 +354,7 @@ PluginComponent {
             spacing: Theme.spacingS
             anchors.verticalCenter: parent.verticalCenter
 
-            DankIcon {
+            DIcon {
                 name: runtimeState.available ? "vpn_lock" : "vpn_key_off"
                 color: runtimeState.available ? Theme.primary : Theme.surfaceVariantText
                 size: Theme.iconSize - 2
@@ -380,7 +381,7 @@ PluginComponent {
             spacing: Theme.spacingXS
             anchors.horizontalCenter: parent.horizontalCenter
 
-            DankIcon {
+            DIcon {
                 name: runtimeState.available ? "vpn_lock" : "vpn_key_off"
                 color: runtimeState.available ? Theme.primary : Theme.surfaceVariantText
                 size: Theme.iconSize - 2
@@ -482,7 +483,7 @@ PluginComponent {
                                 opacity: (root.loading || root.busy) ? 0.5 : 1
                                 Behavior on color { ColorAnimation { duration: 150 } }
 
-                                DankIcon {
+                                DIcon {
                                     anchors.centerIn: parent
                                     name: "refresh"
                                     color: Theme.surfaceText
@@ -522,7 +523,7 @@ PluginComponent {
 
                                 Row {
                                     spacing: Theme.spacingS
-                                    DankIcon { name: "error"; color: Theme.error; size: Theme.iconSize - 4 }
+                                    DIcon { name: "error"; color: Theme.error; size: Theme.iconSize - 4 }
                                     StyledText {
                                         text: "Helper Error"
                                         color: Theme.error
@@ -837,7 +838,7 @@ PluginComponent {
                                                         }
                                                     }
 
-                                                    DankIcon {
+                                                    DIcon {
                                                         id: iconInd
                                                         anchors.verticalCenter: parent.verticalCenter
                                                         name: isExpanded ? "expand_less" : "expand_more"
@@ -990,7 +991,7 @@ PluginComponent {
                                                     anchors.margins: Theme.spacingM
                                                     spacing: Theme.spacingM
 
-                                                    DankIcon {
+                                                    DIcon {
                                                         anchors.verticalCenter: parent.verticalCenter
                                                         name: modelData.isCurrent ? "radio_button_checked" : "radio_button_unchecked"
                                                         color: modelData.isCurrent ? Theme.primary : Theme.surfaceVariantText
