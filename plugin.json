@@ -3,6 +3,7 @@
   "name": "Clash Verge",
   "description": "Lightweight Clash Verge overview, switching, and on-demand delay testing popout for DankMaterialShell",
   "version": "0.1.0",
+  "requires_dms": ">=2.0.0",
   "author": "youngshine",
   "icon": "vpn_lock",
   "type": "widget",
